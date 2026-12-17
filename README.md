@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare DDoS Mitigation & Magic Transit](https://cloudflare.com)**  
-
-  Global Anycast edge network providing unmetered, autonomous L3, L4, and L7 DDoS mitigation, BGP network protection, and adaptive behavioral rate limiting in under 3 seconds.
-
-
-
-- **[Akamai Prolexic](https://akamai.com)**  
-
-  Dedicated cloud-based DDoS scrubbing platform with globally distributed scrubbing centers and 24/7 SOC engineering to absorb multi-terabit volumetric and protocol attacks.
-
-
-
-- **[Imperva DDoS Protection](https://imperva.com)**  
-
-  Always-on and on-demand DDoS mitigation service protecting websites, networks, DNS infrastructure, and individual IPs via BGP diversion and automated Layer 7 bot filtering.
-
-
-
-- **[NETSCOUT ArborSight / Arbor Cloud](https://netscout.com)**  
-
-  Carrier-grade hybrid DDoS protection combining on-premises packet inspection appliances with cloud-based volumetric scrubbing and ATLAS global threat intelligence.
-
-
-
-- **[Radware DefensePro / Cloud DDoS](https://radware.com)**  
-
-  Real-time behavioral DDoS mitigation solution utilizing machine learning algorithms to generate automated signatures against zero-day floods, burst attacks, and encrypted SSL/TLS floods.
-
-
-
-- **[AWS Shield Advanced](https://amazon.com)**  
-
-  Managed DDoS protection service safeguarding Elastic Load Balancing, CloudFront, Global Accelerator, Route 53, and EC2 resources with 24/7 AWS Shield Response Team (SRT) support and cost protection.
-
-
-
-- **[Fastly DDoS Protection](https://fastly.com)**  
-
-  Software-defined edge cloud platform delivering built-in Layer 3/4/7 DDoS absorption, Instant Purge, and Next-Gen WAF rate limiting across high-bandwidth global PoPs.
-
-
-
-- **[Nexusguard](https://nexusguard.com)**  
-
-  Cloud-based DDoS security provider specializing in multi-layered mitigation for CSPs, enterprises, and origin infrastructure using clean-pipe BGP routing and application-layer defense.
-
-
-
-- **[Link11](https://link11.com)**  
-
-  AI-driven European cloud DDoS protection platform offering automated zero-touch mitigation across web, network, and DNS layers with patented machine-learning traffic profiling.
-
-
-
-- **[Corero SmartWall ONE](https://corero.com)**  
-
-  Real-time, inline DDoS protection solution engineered for service providers, hosting companies, and enterprises to automatically block volumetric and sub-second attacks without adding latency.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Cloudflare DDoS Mitigation & Magic Transit](https://cloudflare.com)** | Global Anycast edge network providing unmetered, autonomous L3, L4, and L7 DDoS mitigation, BGP network protection, and adaptive behavioral rate limiting in under 3 seconds. | Pro Plan: $20/mo (Web L7); Magic Transit (L3/L4): ~$2,000+/mo (Enterprise contract) | Free Forever Plan (Web L7): Unmetered L7 DDoS mitigation for proxied HTTP/S domains; Network Flow monitoring free up to 10 routers, 25 rules, and 250 flows/sec (no free L3/L4 Magic Transit). |
+| **[Akamai Prolexic](https://akamai.com)** | Dedicated cloud-based DDoS scrubbing platform with globally distributed scrubbing centers and 24/7 SOC engineering to absorb multi-terabit volumetric and protocol attacks. | ~$10,000+/mo (annual enterprise commitment, scaled by clean bandwidth & IP prefixes) | No free tier or self-serve free trial; custom Proof of Concept (PoC) / demo available via enterprise sales. |
+| **[Imperva DDoS Protection](https://imperva.com)** | Always-on and on-demand DDoS mitigation service protecting websites, networks, DNS infrastructure, and individual IPs via BGP diversion and automated Layer 7 bot filtering. | Cloud WAF + basic DDoS: ~$59/mo; Enterprise DDoS for Networks: ~$10,000+/yr | No free forever tier; 30-day free trial available for Application Security suite (with trial bandwidth caps). |
+| **[NETSCOUT ArborSight / Arbor Cloud](https://netscout.com)** | Carrier-grade hybrid DDoS protection combining on-premises packet inspection appliances with cloud-based volumetric scrubbing and ATLAS global threat intelligence. | Arbor Cloud: ~$50,000+/yr; On-prem Arbor Edge Defense (AED): $30,000–$80,000+ per unit | No free tier or self-serve free trial; structured PoC / demo available via enterprise sales. |
+| **[Radware DefensePro / Cloud DDoS](https://radware.com)** | Real-time behavioral DDoS mitigation solution utilizing machine learning algorithms to generate automated signatures against zero-day floods, burst attacks, and encrypted SSL/TLS floods. | Cloud DDoS: ~$2,700–$3,000+/mo (10 Mbps clean traffic baseline); DefensePro hardware: $30,000+ | No free tier or self-serve free trial; custom PoC / security assessment available via enterprise sales. |
+| **[AWS Shield Advanced](https://amazon.com)** | Managed DDoS protection service safeguarding Elastic Load Balancing, CloudFront, Global Accelerator, Route 53, and EC2 resources with 24/7 AWS Shield Response Team (SRT) support and cost protection. | $3,000/mo per organization (1-year commitment) + data transfer out fees | AWS Shield Standard (Free Forever): $0/mo, automatically enabled for all AWS accounts for baseline L3/L4 protection on EC2, ELB, CloudFront, Global Accelerator, and Route 53. |
+| **[Fastly DDoS Protection](https://fastly.com)** | Software-defined edge cloud platform delivering built-in Layer 3/4/7 DDoS absorption, Instant Purge, and Next-Gen WAF rate limiting across high-bandwidth global PoPs. | $1.00 per 10,000 non-attack requests (metered); Security packages from ~$1,500+/mo | Free Forever threshold: First 500,000 non-attack requests/month free; 100% of recognized DDoS attack traffic is excluded from billing (Zero Attack Fees). |
+| **[Nexusguard](https://nexusguard.com)** | Cloud-based DDoS security provider specializing in multi-layered mitigation for CSPs, enterprises, and origin infrastructure using clean-pipe BGP routing and application-layer defense. | ~$1,000–$3,000+/mo (annual/multi-year enterprise subscription, scaled by clean bandwidth) | No free tier or self-serve free trial; free guided product demo available via sales or AWS Marketplace. |
+| **[Link11](https://link11.com)** | AI-driven European cloud DDoS protection platform offering automated zero-touch mitigation across web, network, and DNS layers with patented machine-learning traffic profiling. | Core / Advanced self-service plans: ~$2,000–$5,000+/yr (scaled by traffic & domains) | No free tier or traditional free trial; offers a 90-day money-back guarantee on eligible Core and Advanced self-service plans. |
+| **[Corero SmartWall ONE](https://corero.com)** | Real-time, inline DDoS protection solution engineered for service providers, hosting companies, and enterprises to automatically block volumetric and sub-second attacks without adding latency. | ~$20,000–$50,000+/yr (software/hardware licensing scaled by 10G/100G+ line-rate capacity) | No free tier or self-serve free trial; custom PoC / demo available via Corero sales or partners (HPE, Juniper). |
 
 
 
