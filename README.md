@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-DDOS-Protection-Mitigation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-DDOS-Protection-Mitigation?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-DDOS-Protection-Mitigation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-DDOS-Protection-Mitigation?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-DDOS-Protection-Mitigation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-DDOS-Protection-Mitigation?style=flat-square&color=blue" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -58,40 +58,40 @@ The sector features a **concentrated core** dominated by a few hyperscalers and 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   Cloud-native high-performance L7 edge and service proxy featuring built-in rate limiting, circuit breaking, connection draining, and overload management to mitigate L7 DDoS floods.
 
-- **[SafeLine WAF](https://github.com/chaitin/SafeLine)** [![GitHub stars](https://img.shields.io/github/stars/chaitin/SafeLine?style=social&color=white)](https://github.com/chaitin/SafeLine/stargazers)  
+- **[SafeLine WAF](https://github.com/chaitin/SafeLine)** [![GitHub_Stars](https://img.shields.io/github/stars/chaitin/SafeLine?style=social&color=white)](https://github.com/chaitin/SafeLine/stargazers)  
   Self-hosted open-source Web Application Firewall powered by semantic analysis and reverse-proxy rate limiting to shield web applications and APIs from HTTP floods and automated bots.
 
-- **[Fail2ban](https://github.com/fail2ban/fail2ban)** [![GitHub stars](https://img.shields.io/github/stars/fail2ban/fail2ban?style=social&color=white)](https://github.com/fail2ban/fail2ban/stargazers)  
+- **[Fail2ban](https://github.com/fail2ban/fail2ban)** [![GitHub_Stars](https://img.shields.io/github/stars/fail2ban/fail2ban?style=social&color=white)](https://github.com/fail2ban/fail2ban/stargazers)  
   Log-parsing intrusion prevention daemon that dynamically updates firewall rules (iptables, nftables, firewalld) to ban IPs exhibiting malicious or flood-like behavior.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Modern, collaborative open-source IPS/WAF and behavioral security engine that parses logs and network flows to block Layer 7 HTTP floods, scrapers, and brute-force attacks at the firewall or reverse proxy.
 
-- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
+- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub_Stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
   Next-generation, open-source cloud-native Web Application Firewall (WAF) built on NGINX featuring automated DDoS rate limiting, bot challenges, bad-behavior banning, and ModSecurity CRS integration.
 
-- **[ModSecurity (OWASP ModSecurity)](https://github.com/owasp-modsecurity/ModSecurity)** [![GitHub stars](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers)  
+- **[ModSecurity (OWASP ModSecurity)](https://github.com/owasp-modsecurity/ModSecurity)** [![GitHub_Stars](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers)  
   Industry-standard open-source Web Application Firewall engine providing real-time HTTP traffic monitoring, request anomaly scoring, and Layer 7 attack filtering for NGINX and Apache.
 
-- **[ntopng](https://github.com/ntop/ntopng)** [![GitHub stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
+- **[ntopng](https://github.com/ntop/ntopng)** [![GitHub_Stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
   High-speed web-based traffic analysis and flow collection tool providing real-time visibility into volumetric anomalies, DDoS bursts, and network behavioral patterns.
 
-- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance, multi-threaded open-source Intrusion Detection and Prevention System (IDS/IPS) and Network Security Monitoring engine capable of inspecting and dropping malicious packet floods at wire speed.
 
-- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
+- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub_Stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
   Enterprise-grade, OWASP ModSecurity CRS-compatible open-source Web Application Firewall written in Go, designed to integrate seamlessly with Caddy, Envoy, and Traefik for L7 protection.
 
-- **[FastNetMon Community](https://github.com/pavel-odintsov/fastnetmon)** [![GitHub stars](https://img.shields.io/github/stars/pavel-odintsov/fastnetmon?style=social&color=white)](https://github.com/pavel-odintsov/fastnetmon/stargazers)  
+- **[FastNetMon Community](https://github.com/pavel-odintsov/fastnetmon)** [![GitHub_Stars](https://img.shields.io/github/stars/pavel-odintsov/fastnetmon?style=social&color=white)](https://github.com/pavel-odintsov/fastnetmon/stargazers)  
   High-performance open-source DDoS detection analyzer supporting sFlow, NetFlow, IPFIX, and port mirroring to trigger automated BGP blackhole (RTBH) or BGP Flowspec mitigation within seconds.
 
-- **[XDP-Firewall](https://github.com/gamemann/XDP-Firewall)** [![GitHub stars](https://img.shields.io/github/stars/gamemann/XDP-Firewall?style=social&color=white)](https://github.com/gamemann/XDP-Firewall/stargazers)  
+- **[XDP-Firewall](https://github.com/gamemann/XDP-Firewall)** [![GitHub_Stars](https://img.shields.io/github/stars/gamemann/XDP-Firewall?style=social&color=white)](https://github.com/gamemann/XDP-Firewall/stargazers)  
   High-speed Linux eBPF/XDP stateless firewall designed to drop volumetric packet floods at the NIC driver level with minimal CPU overhead.
 
-- **[xdp-tools / XDP DDoS Filters](https://github.com/xdp-project/xdp-tools)** [![GitHub stars](https://img.shields.io/github/stars/xdp-project/xdp-tools?style=social&color=white)](https://github.com/xdp-project/xdp-tools/stargazers)  
+- **[xdp-tools / XDP DDoS Filters](https://github.com/xdp-project/xdp-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/xdp-project/xdp-tools?style=social&color=white)](https://github.com/xdp-project/xdp-tools/stargazers)  
   Linux kernel eBPF/XDP utilities and packet-dropping libraries capable of filtering millions of malicious packets per second directly at the network driver level before kernel memory allocation.
 
 
